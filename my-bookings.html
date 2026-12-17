@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View and manage your hostel room reservations.">
+    <title>My Bookings | Hostel Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">H</span>
+            <span>HOSTEL<span class="logo-highlight">BOOKING</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-navigation" id="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="booking.html">Book a Room</a>
+            <a href="my-bookings.html" class="active">My Bookings</a>
+            <a href="about.html">About</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="rooms-hero">
+        <div class="container">
+            <p class="section-tag">RESERVATION MANAGEMENT</p>
+            <h1>My <span>Bookings</span></h1>
+            <p>View your reservations and manage your accommodation.</p>
+        </div>
+    </section>
+
+    <section class="my-bookings-section">
+        <div class="container">
+
+            <div class="my-bookings-heading">
+                <div>
+                    <p class="section-tag">YOUR RESERVATIONS</p>
+                    <h2>Booking Records</h2>
+                    <p>Search using your booking reference or registration number.</p>
+                </div>
+
+                <a href="rooms.html" class="find-room-button">
+                    Find a Room
+                </a>
+            </div>
+
+            <div class="booking-search">
+                <label for="booking-search">Search bookings</label>
+                <input
+                    type="search"
+                    id="booking-search"
+                    placeholder="Enter booking reference or registration number">
+            </div>
+
+            <div class="booking-summary">
+                <div class="booking-summary-card">
+                    <span>Total Bookings</span>
+                    <strong id="total-bookings">0</strong>
+                </div>
+
+                <div class="booking-summary-card">
+                    <span>Active Bookings</span>
+                    <strong id="active-bookings">0</strong>
+                </div>
+
+                <div class="booking-summary-card">
+                    <span>Cancelled Bookings</span>
+                    <strong id="cancelled-bookings">0</strong>
+                </div>
+            </div>
+
+            <div id="my-bookings-list" class="my-bookings-list">
+                <div class="bookings-loading">Loading booking records...</div>
+            </div>
+
+            <div id="no-bookings" class="no-bookings" hidden>
+                <h3>No bookings found</h3>
+                <p>There are no matching reservation records.</p>
+                <a href="rooms.html" class="find-room-button">
+                    Browse Rooms
+                </a>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <div>
+            <a href="index.html" class="footer-logo">HOSTEL BOOKING</a>
+            <p>Find. Reserve. Stay.</p>
+        </div>
+        <p>&copy; 2026 Hostel Booking System. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

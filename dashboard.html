@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hostel Booking System management dashboard.">
+    <title>Dashboard | Hostel Booking System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">H</span>
+                <span>HOSTEL<span class="logo-highlight">BOOKING</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-navigation" id="main-navigation">
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="booking.html">Book Now</a>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="about.html">About Us</a>
+                <a href="dashboard.html" class="active">Dashboard</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="dashboard-page">
+
+        <section class="dashboard-hero">
+            <div class="container">
+                <span class="dashboard-label">HOSTEL MANAGEMENT</span>
+                <h1>Management Dashboard</h1>
+                <p>Monitor room availability, bookings and hostel occupancy.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-content container">
+
+            <div class="dashboard-heading">
+                <div>
+                    <h2>Overview</h2>
+                    <p>Current hostel accommodation statistics</p>
+                </div>
+
+                <a href="rooms.html" class="dashboard-action">
+                    Manage Rooms
+                </a>
+            </div>
+
+            <!-- STATISTICS -->
+            <div class="dashboard-stats">
+
+                <article class="dashboard-stat">
+                    <div class="stat-icon">🏢</div>
+                    <p>Total Rooms</p>
+                    <h3 id="dashboard-total-rooms">1,000</h3>
+                    <span>Across four hostel blocks</span>
+                </article>
+
+                <article class="dashboard-stat">
+                    <div class="stat-icon">🟢</div>
+                    <p>Available Rooms</p>
+                    <h3 id="dashboard-available-rooms">—</h3>
+                    <span>Ready for booking</span>
+                </article>
+
+                <article class="dashboard-stat">
+                    <div class="stat-icon">🔵</div>
+                    <p>Occupied Rooms</p>
+                    <h3 id="dashboard-occupied-rooms">—</h3>
+                    <span>Currently booked</span>
+                </article>
+
+                <article class="dashboard-stat">
+                    <div class="stat-icon">📋</div>
+                    <p>Active Bookings</p>
+                    <h3 id="dashboard-active-bookings">—</h3>
+                    <span>Confirmed bookings</span>
+                </article>
+
+                <article class="dashboard-stat">
+                    <div class="stat-icon">❌</div>
+                    <p>Cancelled Bookings</p>
+                    <h3 id="dashboard-cancelled-bookings">—</h3>
+                    <span>Cancelled records</span>
+                </article>
+
+                <article class="dashboard-stat">
+                    <div class="stat-icon">👥</div>
+                    <p>Available Capacity</p>
+                    <h3 id="dashboard-available-capacity">—</h3>
+                    <span>Student spaces</span>
+                </article>
+
+            </div>
+
+            <!-- OCCUPANCY -->
+            <div class="dashboard-main-grid">
+
+                <section class="dashboard-panel occupancy-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Room Occupancy</h2>
+                            <p>Percentage of rooms currently occupied</p>
+                        </div>
+                    </div>
+
+                    <div class="occupancy-display">
+                        <div class="occupancy-circle" id="occupancy-circle">
+                            <div>
+                                <strong id="occupancy-percentage">0%</strong>
+                                <span>Occupied</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="occupancy-legend">
+                        <span><i class="legend-dot occupied-dot"></i> Occupied</span>
+                        <span><i class="legend-dot available-dot"></i> Available</span>
+                    </div>
+                </section>
+
+                <!-- BLOCK DISTRIBUTION -->
+                <section class="dashboard-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Hostel Block Distribution</h2>
+                            <p>Room occupancy in each block</p>
+                        </div>
+                    </div>
+
+                    <div id="block-distribution" class="block-distribution">
+                        <p class="dashboard-loading">Loading block statistics...</p>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- RECENT BOOKINGS -->
+            <section class="dashboard-panel recent-bookings-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Recent Bookings</h2>
+                        <p>Latest student booking records</p>
+                    </div>
+
+                    <a href="my-bookings.html">View all bookings</a>
+                </div>
+
+                <div class="dashboard-table-wrapper">
+                    <table class="dashboard-table">
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Student</th>
+                                <th>Registration</th>
+                                <th>Room</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="dashboard-recent-bookings">
+                            <tr>
+                                <td colspan="6" class="dashboard-loading">
+                                    Loading booking records...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <div class="dashboard-note">
+                <strong>Management notice:</strong>
+                This dashboard displays information stored in this browser.
+                A production system requires a shared database and authorised
+                administrator access.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">H</span>
+                    <span>HOSTEL<span class="logo-highlight">BOOKING</span></span>
+                </a>
+                <p>Find. Reserve. Stay.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="about.html">About Us</a>
+            </div>
+
+            <p class="copyright">
+                &copy; 2026 Hostel Booking System. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>

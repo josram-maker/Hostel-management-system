@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve your student hostel accommodation.">
+    <title>Book a Room | Hostel Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">H</span>
+            <span>HOSTEL<span class="logo-highlight">BOOKING</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-navigation" id="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="booking.html" class="active">Book a Room</a>
+            <a href="my-bookings.html">My Bookings</a>
+            <a href="about.html">About</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="rooms-hero">
+        <div class="container">
+            <p class="section-tag">RESERVE YOUR ACCOMMODATION</p>
+            <h1>Book Your <span>Room</span></h1>
+            <p>Complete the form below to reserve your student accommodation.</p>
+        </div>
+    </section>
+
+    <section class="booking-section">
+        <div class="container booking-layout">
+
+            <div class="booking-form-container">
+                <div class="booking-heading">
+                    <p class="section-tag">STUDENT INFORMATION</p>
+                    <h2>Booking Details</h2>
+                    <p>Enter accurate information to complete your reservation.</p>
+                </div>
+
+                <form id="booking-form">
+
+                    <div class="form-group">
+                        <label for="student-name">Full Name *</label>
+                        <input type="text" id="student-name"
+                               placeholder="Enter your full name"
+                               minlength="3" maxlength="100" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registration-number">Registration Number *</label>
+                        <input type="text" id="registration-number"
+                               placeholder="Enter registration number"
+                               minlength="3" maxlength="40" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="student-email">Email Address *</label>
+                        <input type="email" id="student-email"
+                               placeholder="example@email.com"
+                               maxlength="120" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="student-phone">Phone Number *</label>
+                        <input type="tel" id="student-phone"
+                               placeholder="e.g. 0712345678"
+                               minlength="9" maxlength="16" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="selected-room">Select Room *</label>
+                        <select id="selected-room" required>
+                            <option value="">Loading available rooms...</option>
+                        </select>
+                    </div>
+
+                    <div class="booking-price-display">
+                        <span>Room Price</span>
+                        <strong id="booking-price">KSh 0</strong>
+                    </div>
+
+                    <p class="form-note">
+                        Your reservation will be recorded as confirmed in
+                        this demonstration system. No payment is processed.
+                    </p>
+
+                    <button type="submit" class="booking-submit-button"
+                            id="booking-submit">
+                        Confirm Booking
+                    </button>
+
+                    <p id="booking-message" class="booking-message"
+                       role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+            <aside class="booking-information">
+                <h3>Accommodation Information</h3>
+
+                <div class="booking-info-item">
+                    <span>Hostel Blocks</span>
+                    <strong>4 Blocks (A–D)</strong>
+                </div>
+
+                <div class="booking-info-item">
+                    <span>Floors</span>
+                    <strong>5 Floors per Block</strong>
+                </div>
+
+                <div class="booking-info-item">
+                    <span>Total Rooms</span>
+                    <strong>1,000 Rooms</strong>
+                </div>
+
+                <div class="booking-info-item">
+                    <span>Room Capacity</span>
+                    <strong>4 Students</strong>
+                </div>
+
+                <div class="booking-info-item">
+                    <span>Study Areas</span>
+                    <strong>4 per Room</strong>
+                </div>
+
+                <div class="booking-info-item">
+                    <span>Uniform Price</span>
+                    <strong>KSh 10,000</strong>
+                </div>
+
+                <p class="booking-side-note">
+                    Every room provides four individual student study areas
+                    to support comfortable academic living.
+                </p>
+            </aside>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <div>
+            <a href="index.html" class="footer-logo">HOSTEL BOOKING</a>
+            <p>Find. Reserve. Stay.</p>
+        </div>
+        <p>&copy; 2026 Hostel Booking System. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

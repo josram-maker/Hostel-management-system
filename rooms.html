@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse student accommodation rooms and find your ideal hostel room.">
+    <title>Available Rooms | Hostel Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">H</span>
+            <span>HOSTEL<span class="logo-highlight">BOOKING</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-navigation" id="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="rooms.html" class="active">Rooms</a>
+            <a href="booking.html">Book a Room</a>
+            <a href="my-bookings.html">My Bookings</a>
+            <a href="about.html">About</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="rooms-hero">
+        <div class="container">
+            <p class="section-tag">STUDENT ACCOMMODATION</p>
+            <h1>Find Your Perfect <span>Room</span></h1>
+            <p>
+                Explore our hostel accommodation, compare available rooms
+                and choose a comfortable place to stay.
+            </p>
+        </div>
+    </section>
+
+    <section class="rooms-section">
+        <div class="container">
+
+            <div class="rooms-heading">
+                <div>
+                    <p class="section-tag">ROOM DIRECTORY</p>
+                    <h2>Explore Our Rooms</h2>
+                    <p class="rooms-description">
+                        Four hostel blocks, five floors per block and
+                        comfortable shared accommodation.
+                    </p>
+                </div>
+
+                <div class="room-count">
+                    <strong id="total-rooms">1,000</strong>
+                    <span>Total Rooms</span>
+                </div>
+            </div>
+
+            <div class="room-filters">
+                <div class="filter-field search-field">
+                    <label for="room-search">Search rooms</label>
+                    <input
+                        type="search"
+                        id="room-search"
+                        placeholder="Search room e.g. A-001">
+                </div>
+
+                <div class="filter-field">
+                    <label for="block-filter">Hostel Block</label>
+                    <select id="block-filter">
+                        <option value="all">All Blocks</option>
+                        <option value="A">Block A</option>
+                        <option value="B">Block B</option>
+                        <option value="C">Block C</option>
+                        <option value="D">Block D</option>
+                    </select>
+                </div>
+
+                <div class="filter-field">
+                    <label for="floor-filter">Floor</label>
+                    <select id="floor-filter">
+                        <option value="all">All Floors</option>
+                        <option value="1">Floor 1</option>
+                        <option value="2">Floor 2</option>
+                        <option value="3">Floor 3</option>
+                        <option value="4">Floor 4</option>
+                        <option value="5">Floor 5</option>
+                    </select>
+                </div>
+
+                <div class="filter-field">
+                    <label for="availability-filter">Availability</label>
+                    <select id="availability-filter">
+                        <option value="all">All Rooms</option>
+                        <option value="available">Available</option>
+                        <option value="booked">Booked</option>
+                    </select>
+                </div>
+
+                <button type="button" class="filter-reset" id="reset-filters">
+                    Reset Filters
+                </button>
+            </div>
+
+            <div class="rooms-results">
+                <p id="results-count">Loading rooms...</p>
+            </div>
+
+            <div class="rooms-grid" id="rooms-grid">
+                <div class="rooms-loading">Loading hostel rooms...</div>
+            </div>
+
+            <div class="no-rooms" id="no-rooms" hidden>
+                <h3>No rooms found</h3>
+                <p>Try changing your search or filter options.</p>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <div>
+            <a href="index.html" class="footer-logo">HOSTEL BOOKING</a>
+            <p>Find. Reserve. Stay.</p>
+        </div>
+        <p>&copy; 2026 Hostel Booking System. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

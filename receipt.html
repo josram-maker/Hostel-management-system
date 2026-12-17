@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="View and print your hostel accommodation booking receipt.">
+
+    <title>Booking Receipt | Hostel Booking System</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header no-print">
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">H</span>
+                <span>HOSTEL<span class="logo-highlight">BOOKING</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-navigation" id="main-navigation">
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="booking.html">Book Now</a>
+                <a href="my-bookings.html">My Bookings</a>
+                <a href="about.html">About Us</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="receipt-page">
+
+        <div class="container receipt-container">
+
+            <div class="receipt-page-heading no-print">
+                <span class="section-label">BOOKING CONFIRMATION</span>
+                <h1>Your Booking Receipt</h1>
+                <p>Review your accommodation details and print your receipt.</p>
+            </div>
+
+            <div id="receipt-message" class="receipt-message">
+                Loading booking information...
+            </div>
+
+            <section id="receipt-content" class="receipt-card" hidden>
+
+                <div class="receipt-top">
+                    <div class="receipt-brand">
+                        <div class="receipt-logo">H</div>
+                        <div>
+                            <h2>HOSTEL BOOKING</h2>
+                            <p>Find. Reserve. Stay.</p>
+                        </div>
+                    </div>
+
+                    <div class="receipt-heading">
+                        <h1>BOOKING RECEIPT</h1>
+                        <span id="receipt-status" class="receipt-status">
+                            CONFIRMED
+                        </span>
+                    </div>
+                </div>
+
+                <div class="receipt-reference">
+                    <div>
+                        <span>BOOKING REFERENCE</span>
+                        <strong id="receipt-reference">—</strong>
+                    </div>
+
+                    <div>
+                        <span>BOOKING DATE</span>
+                        <strong id="receipt-date">—</strong>
+                    </div>
+                </div>
+
+                <div class="receipt-section">
+                    <h3>Student Information</h3>
+
+                    <div class="receipt-details-grid">
+
+                        <div class="receipt-detail">
+                            <span>Full Name</span>
+                            <strong id="receipt-student-name">—</strong>
+                        </div>
+
+                        <div class="receipt-detail">
+                            <span>Registration Number</span>
+                            <strong id="receipt-registration">—</strong>
+                        </div>
+
+                        <div class="receipt-detail">
+                            <span>Email Address</span>
+                            <strong id="receipt-email">—</strong>
+                        </div>
+
+                        <div class="receipt-detail">
+                            <span>Phone Number</span>
+                            <strong id="receipt-phone">—</strong>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="receipt-section">
+                    <h3>Accommodation Information</h3>
+
+                    <div class="receipt-details-grid">
+
+                        <div class="receipt-detail">
+                            <span>Hostel Block</span>
+                            <strong id="receipt-block">—</strong>
+                        </div>
+
+                        <div class="receipt-detail">
+                            <span>Floor</span>
+                            <strong id="receipt-floor">—</strong>
+                        </div>
+
+                        <div class="receipt-detail">
+                            <span>Room Number</span>
+                            <strong id="receipt-room">—</strong>
+                        </div>
+
+                        <div class="receipt-detail">
+                            <span>Room Capacity</span>
+                            <strong id="receipt-capacity">4 Students</strong>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="receipt-payment">
+                    <div>
+                        <span>Accommodation Price</span>
+                        <strong id="receipt-price">KSh 10,000</strong>
+                    </div>
+
+                    <p>
+                        This receipt confirms the booking record.
+                        It does not constitute proof of payment.
+                    </p>
+                </div>
+
+                <div class="receipt-footer">
+                    <strong>Thank you for choosing Hostel Booking System.</strong>
+                    <p>Keep this receipt for your accommodation records.</p>
+                    <span>Find. Reserve. Stay.</span>
+                </div>
+
+            </section>
+
+            <div id="receipt-actions" class="receipt-actions no-print" hidden>
+
+                <button type="button" id="print-receipt" class="receipt-print-button">
+                    Print Receipt
+                </button>
+
+                <a href="my-bookings.html" class="receipt-back-button">
+                    My Bookings
+                </a>
+
+                <a href="index.html" class="receipt-home-button">
+                    Return Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer no-print">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">H</span>
+                    <span>HOSTEL<span class="logo-highlight">BOOKING</span></span>
+                </a>
+                <p>Find. Reserve. Stay.</p>
+            </div>
+
+            <p class="copyright">
+                &copy; 2026 Hostel Booking System. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
