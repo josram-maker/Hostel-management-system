@@ -1,6 +1,15 @@
 # 🏨 Hostel Booking System
 
 ### Find. Reserve. Stay.
+Project by;
+
+SAMUEL KILONZO
+
+FELIX MUTUA
+
+ALBERT JOSHUA
+
+EMMANUEL MAMBO
 
 A modern, responsive, web-based **Student Hostel Booking System** developed using HTML5, CSS3, JavaScript and JSON.
 
